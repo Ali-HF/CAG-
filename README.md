@@ -1,28 +1,36 @@
-# CAG-
-Calculus and Analytical Geometry notes &amp; resources — NED University. Open for fellow students to reference/contribute.
+# Calculus and Analytical Geometry (CAG) — NED University
 
-# CAG - NED University
+**Institution:** NED University of Engineering & Technology  
+**Course:** Calculus and Analytical Geometry
 
-Coursework, notes, and problem sets for Calculus and Analytic Geometry (CAG) at NED University of Engineering & Technology.
+Open-access notes, worked problem sheets, and exam revision PDFs for fellow students.
 
-## 📁 Structure
-- `lectures/` — Lecture notes and slides
-- `assignments/` — Homework and problem sets
-- `past-papers/` — Previous exam papers and solutions
-- `resources/` — Reference material, YouTube links, extra practice
+## Repository Structure
 
-## 🎯 Topics Covered
-- Limits and continuity
-- Differentiation and applications
-- Integration techniques
-- Sequences and series
-- Analytic geometry (conics, vectors)
+```text
+├── lectures/            # Topic-wise lecture notes (Series, Derivatives, Integration, Beta/Gamma, Analytic Geometry)
+├── assignments/         # Homework submissions
+├── practice-sheets/     # Worked practice sheets (1–3)
+├── exam-prep/           # Quiz prep and one-shot revision summaries
+└── README.md
+```
 
-## 🤝 Contributing
-Fellow students are welcome to open PRs for corrections or additional notes. Please keep formatting consistent.
+## Topics Covered
 
-## ⚠️ Disclaimer
-This repo is meant for learning and reference only. Please don't copy-paste for graded submissions — use it to understand concepts.
+- Functions, Inequalities & Limits (`L'Hôpital's Rule`, Asymptotes)
+- Successive & Partial Differentiation (`Leibniz Theorem`, Curvature, Constrained Extrema)
+- Infinite Series (`Sequences & Series`, `Maclaurin`, `Taylor`)
+- Integration, Reduction Formulas, `Beta` & `Gamma` Functions
+- Numerical Methods (`Newton-Raphson`), Complex Numbers & Analytic Geometry
 
-## 📄 License
-MIT
+## How to Use & Contribute
+
+```bash
+git clone https://github.com/Ali-HF/CAG-.git
+```
+
+Fellow students are welcome to open PRs for corrections or additional past papers/notes.
+
+## Academic Integrity Notice
+
+This repository is meant for learning and reference only. Do not submit copies as your own graded work.
